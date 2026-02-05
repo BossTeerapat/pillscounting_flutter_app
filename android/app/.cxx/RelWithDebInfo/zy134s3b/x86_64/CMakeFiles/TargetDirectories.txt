@@ -1,0 +1,2 @@
+F:/Project/pill_counting/android/app/.cxx/RelWithDebInfo/zy134s3b/x86_64/CMakeFiles/edit_cache.dir
+F:/Project/pill_counting/android/app/.cxx/RelWithDebInfo/zy134s3b/x86_64/CMakeFiles/rebuild_cache.dir

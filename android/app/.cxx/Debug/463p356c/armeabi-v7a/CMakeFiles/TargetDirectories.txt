@@ -1,0 +1,2 @@
+F:/Project/pill_counting/android/app/.cxx/Debug/463p356c/armeabi-v7a/CMakeFiles/edit_cache.dir
+F:/Project/pill_counting/android/app/.cxx/Debug/463p356c/armeabi-v7a/CMakeFiles/rebuild_cache.dir

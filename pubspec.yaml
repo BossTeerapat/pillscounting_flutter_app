@@ -1,0 +1,75 @@
+name: pill_counting
+description: "A new Flutter project."
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter # SDK หลักสำหรับพัฒนาแอปด้วย Flutter
+
+  cupertino_icons: ^1.0.8 # ไอคอนสไตล์ iOS จาก Cupertino
+  camera: ^0.11.1 # ใช้ในการเข้าถึงกล้องของอุปกรณ์
+  curved_navigation_bar: ^1.0.6 # แถบ Navigation
+
+  flutter_launcher_icons: ^0.13.1 # ไอคอนแอป
+  flutter_dotenv: ^5.2.1 # โหลด environment variables จากไฟล์ `.env`
+  flutter_local_notifications: ^18.0.1 # แสดงการแจ้งเตือนภายในเครื่อง
+  flutter_secure_storage: ^9.2.2 # ใช้เก็บข้อมูลที่ปลอดภัย เช่น Token หรือ Credentials โดยเข้ารหัสข้อมูล
+
+  firebase_auth: ^5.3.4 # ระบบยืนยันตัวตน (Authentication) ของ Firebase
+  firebase_core: ^3.9.0 # คอมโพเนนต์หลักที่ต้องใช้สำหรับ Firebase ในแอป Flutter
+  firebase_messaging: ^15.2.3 # ใช้จัดการ Push Notifications ผ่าน Firebase Cloud Messaging (FCM)
+
+  google_sign_in: ^6.2.2 # ใช้สำหรับล็อกอินด้วยบัญชี Google
+  image: ^4.5.2 # ใช้จัดการและประมวลผลภาพ เช่น Resize, Crop, หรือแปลงฟอร์แมตของรูปภาพ
+  intl: ^0.20.1 # ใช้จัดการวันที่ เวลา และฟอร์แมตรูปแบบตัวเลขให้เหมาะสมกับท้องถิ่น
+  shared_preferences: ^2.3.4 # ใช้เก็บข้อมูลแบบ local storage (Key-Value) เช่น theme หรือ setting ต่างๆ
+  tflite_flutter: ^0.11.0 # ใช้รันโมเดล .tflite บน Flutter
+  path: ^1.9.1 # ใช้จัดการเส้นทางไฟล์และไดเร็กทอรี
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter_icons:
+  android: true
+  image_path: "assets/images/logo.png"
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/images/logo.png
+    - assets/images/user_Male.webp
+    - assets/images/user_Female.webp
+    - assets/images/caregiver_Male.webp
+    - assets/images/caregiver_Female.webp
+    - assets/images/Tiffy.jpg
+    - assets/images/Betalol 10mg.jpg
+    - assets/images/Moxipharm 500mg.jpg
+    - assets/images/Enalapril 20mg.jpg
+    - assets/images/Magesto-F.jpg
+    - assets/images/Omeprazole.jpg
+    - assets/images/Zytizine.jpg
+    - assets/images/Dafomin 500mg.jpg
+    - assets/images/Loranta 50mg.jpg
+    - assets/images/Subcyde-cr.jpg
+    - assets/images/icon_PillsToTake.webp
+    - assets/images/background.webp
+    - assets/images/icon_Pills_List.webp
+    - assets/images/icon_Pills_Manage.webp
+    - assets/images/icon_Connection_user.webp
+    - assets/images/icon_Disconnect_user.webp
+    - assets/images/icon_Medication_history.webp
+
+    - assets/ModelPills10.tflite
+    - assets/best_v2-fp16.tflite
